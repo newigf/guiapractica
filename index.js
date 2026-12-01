@@ -21,7 +21,7 @@ const options = {
       version: "1.0.0",
       description: "Demo de Librerias de Ventas API",
     },
-    servers: [{ url: "http://localhost:" + PORT }],
+    servers: [{ url: "/" }],
   },
   apis: ["./routes/*.js"],
 };
